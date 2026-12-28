@@ -6,6 +6,7 @@ Security researcher working on bug bounty and open-source security, with a focus
 
 ## Merged / landed upstream
 
+- **libcap** — [PR #31](https://github.com/AndrewGMorgan/libcap_mirror/pull/31), hand-patched by the maintainer and landed upstream as commit [`404b2a5`](https://git.kernel.org/pub/scm/libs/libcap/libcap.git/commit/?id=404b2a539dcdeba07d9950cbd3332f033be6f533): `cap_set_file()`/`SetFile()` no longer blocks indefinitely opening a FIFO.
 - **TagLib** — [PR #1530](https://github.com/taglib/taglib/pull/1530) (merged): apply `ByteVectorStream` bounds checks to `FileStream` and `DeferredWriteStream`, including 32-bit large-file handling.
 - **php/php-src** — [PR #26462](https://github.com/php/php-src/pull/26462), landed by the maintainer as commit `3cd8faf`: always zeroize hash contexts on free in ext/hash.
 - **libplist** — [PR #357](https://github.com/libimobiledevice/libplist/pull/357), landed by the maintainer with adjustments as commit [`2a01dfb`](https://github.com/libimobiledevice/libplist/commit/2a01dfbe9627a7e3263c1e4eb74b2c53db659ae8): fix hash-flooding quadratic behaviour in dictionary keys with keyed hashing and dynamic resizing.
@@ -14,7 +15,6 @@ Security researcher working on bug bounty and open-source security, with a focus
 
 ## Under review (not merged)
 
-- [libcap #31](https://github.com/AndrewGMorgan/libcap_mirror/pull/31) — `cap_set_file()`/`SetFile()` blocks indefinitely on a FIFO
 - [apache/wicket #2264](https://github.com/apache/wicket/pull/2264) — secure response-header defaults
 - [php/php-src #26461](https://github.com/php/php-src/pull/26461) — make `HashContext` copy self-contained
 - [google/flatbuffers #9640](https://github.com/google/flatbuffers/pull/9640) — signed vtable offset handling in table accessors
