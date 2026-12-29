@@ -15,7 +15,6 @@ Security researcher working on bug bounty and open-source security, with a focus
 
 ## Under review (not merged)
 
-- [apache/wicket #2264](https://github.com/apache/wicket/pull/2264) — secure response-header defaults
 - [php/php-src #26461](https://github.com/php/php-src/pull/26461) — make `HashContext` copy self-contained
 - [google/flatbuffers #9640](https://github.com/google/flatbuffers/pull/9640) — signed vtable offset handling in table accessors
 - [jquery/jquery #5961](https://github.com/jquery/jquery/pull/5961) — drop scripts inside template content in `parseHTML`
